@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="autos.css">
+</head>
+
+<body>
+
+    <h1>Formulario de Compra</h1>
+
+    <form id="formulario">
+
+        <input type="text" id="nombre" placeholder="Nombre">
+        <br><br>
+
+        <input type="email" id="correo" placeholder="Correo">
+        <br><br>
+
+        <input type="text" id="auto" placeholder="Auto que desea">
+        <br><br>
+
+        <button type="button" onclick="enviar()">
+            Enviar
+        </button>
+
+    </form>
+
+    <p id="mensaje"></p>
+
+    <script>
+
+        function enviar(){
+
+            var nombre =
+            document.getElementById("nombre").value;
+
+            var mensaje =
+            document.getElementById("mensaje");
+
+            mensaje.innerHTML =
+            "Gracias por tu compra " + nombre;
+
+        }
+
+    </script>
+
+</body>
+</html>

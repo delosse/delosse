@@ -1,0 +1,34 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+h1{
+    color: darkblue;
+}
+
+img{
+    border-radius: 10px;
+}
+
+.tarjeta{
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px gray;
+}
+
+.tarjeta:hover{
+    transform: scale(1.05);
+}
+
+table{
+    margin: auto;
+}
+
+a img:hover{
+    transform: scale(1.1);
+}
